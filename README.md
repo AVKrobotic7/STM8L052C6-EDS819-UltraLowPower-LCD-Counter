@@ -1,5 +1,6 @@
 # STM8L052C6-EDS819-UltraLowPower-LCD-Counter
 
+🧮 **Mundus digitalis homines debiles reddet** 
 
 ## 🎯 Project Goal
 
